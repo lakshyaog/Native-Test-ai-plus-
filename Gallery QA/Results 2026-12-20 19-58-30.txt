@@ -1,0 +1,92 @@
+Gallery QA — Media test 2, revision 3  2026-12-20T19:58:30
+APM501 / Android 16 / APM501_SW_V06_20261126 / com.nxtquantum.gallery / versionName=1.0
+25 samples. Each temporary file is removed after its test. No double-tap tests.
+Corner order 0123 means red, green, blue, yellow in reading order.
+Testing 1/25  orientation-1.jpg
+Gallery grid  orientation-1.jpg  upright
+Thumbnail corner order  0123
+PASS  orientation-1.jpg — visible, correct color order
+Testing 2/25  orientation-2.jpg
+Gallery grid  orientation-2.jpg  upright
+Thumbnail corner order  0123
+PASS  orientation-2.jpg — visible, correct color order
+Testing 3/25  orientation-3.jpg
+Gallery grid  orientation-3.jpg  upright
+Thumbnail corner order  0123
+PASS  orientation-3.jpg — visible, correct color order
+Testing 4/25  orientation-4.jpg
+Gallery grid  orientation-4.jpg  upright
+Thumbnail corner order  0123
+PASS  orientation-4.jpg — visible, correct color order
+Testing 5/25  orientation-5.jpg
+Gallery grid  orientation-5.jpg  upright
+Thumbnail corner order  0123
+PASS  orientation-5.jpg — visible, correct color order
+Testing 6/25  orientation-6.jpg
+Gallery grid  orientation-6.jpg  upright
+Thumbnail corner order  0123
+PASS  orientation-6.jpg — visible, correct color order
+Testing 7/25  orientation-7.jpg
+Gallery grid  orientation-7.jpg  upright
+Thumbnail corner order  0123
+PASS  orientation-7.jpg — visible, correct color order
+Testing 8/25  orientation-8.jpg
+Gallery grid  orientation-8.jpg  upright
+Thumbnail corner order  0123
+PASS  orientation-8.jpg — visible, correct color order
+Testing 9/25  landscape.jpg
+Gallery grid  landscape.jpg  upright
+PASS  landscape.jpg — visible, correct color order
+Testing 10/25  large.jpg
+Gallery grid  large.jpg  upright
+PASS  large.jpg — visible, correct color order
+Testing 11/25  odd.png
+Gallery grid  odd.png  upright
+PASS  odd.png — visible, correct color order
+Testing 12/25  portrait.png
+Gallery grid  portrait.png  upright
+PASS  portrait.png — visible, correct color order
+Testing 13/25  tall.jpg
+Gallery grid  tall.jpg  upright
+PASS  tall.jpg — visible, correct color order
+Testing 14/25  wide.jpg
+Gallery grid  wide.jpg  upright
+PASS  wide.jpg — visible, correct color order
+Testing 15/25  alpha.png
+Gallery grid  alpha.png  upright
+PASS  alpha.png — visible, correct color order
+Testing 16/25  indexed.gif
+Gallery grid  indexed.gif  upright
+PASS  indexed.gif — visible, correct color order
+Testing 17/25  photo (copy).jpeg
+Gallery grid  photo (copy).jpeg  upright
+PASS  photo (copy).jpeg — visible, correct color order
+Testing 18/25  photo.bmp
+Gallery grid  photo.bmp  upright
+PASS  photo.bmp — visible, correct color order
+Testing 19/25  sample.webp
+Gallery grid  sample.webp  upright
+PASS  sample.webp — visible, correct color order
+Testing 20/25  still.avif
+Gallery grid  still.avif  upright
+PASS  still.avif — visible, correct color order
+Testing 21/25  two.dots #1.png
+Gallery grid  two.dots #1.png  upright
+PASS  two.dots #1.png — visible, correct color order
+Testing 22/25  नमस्ते 01.JPG
+Gallery grid  नमस्ते 01.JPG  upright
+PASS  नमस्ते 01.JPG — visible, correct color order
+Testing 23/25  clip.mp4
+Gallery grid  clip.mp4  moving
+PASS  clip.mp4 — multiple frames visible
+Testing 24/25  motion.gif
+Gallery grid  motion.gif  static
+REVIEW  motion.gif — no motion observed. Check whether playback requires tapping Play.
+Testing 25/25  motion.webp
+Gallery grid  motion.webp  static
+REVIEW  motion.webp — no motion observed. Check whether playback requires tapping Play.
+Finished media checks in Gallery.
+Confirmed removal of temporary sample folder.
+Summary of media checks: {'PASS': 23, 'REVIEW': 2}
+Recorded outcomes for 25 of 25 samples. REVIEW and SKIP need follow-up.
+No issue drafts generated. This does not exclude other defects.

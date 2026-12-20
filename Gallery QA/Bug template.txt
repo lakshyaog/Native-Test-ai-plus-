@@ -1,0 +1,19 @@
+Issue Description
+[Describe the observed behavior, where it happens and its effect. Include device, Android build and Gallery version from Results.]
+
+Expected Result
+[Describe the observable correct behavior.]
+
+Steps to Reproduce
+1. [Starting screen and sample filename]
+2. [Exact actions in order]
+3. [Action that triggers the issue and what appears]
+
+Issue Occurrence
+[Number of failures] out of [completed attempts] under the same conditions.
+
+Evidence Link
+[Add after reproduction]
+
+Evidence Comment
+[Briefly describe what the recording or screenshot shows. Include a timestamp for a video if helpful.]

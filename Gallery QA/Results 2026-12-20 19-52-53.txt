@@ -1,0 +1,84 @@
+Gallery QA — Media test 2  2026-12-20T19:52:53
+APM501 / Android 16 / APM501_SW_V06_20261126 / com.nxtquantum.gallery / versionName=1.0
+25 samples. Each temporary file is removed after its test. No double-tap tests.
+Corner order 0123 means red, green, blue, yellow in reading order.
+Testing 1/25  orientation-1.jpg
+PASS  Launcher returned to Gallery in 132 ms (warm launch).
+SKIP  orientation-1.jpg — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/jpeg pkg=com.nxtquantum.gallery }
+Testing 2/25  orientation-2.jpg
+PASS  Launcher returned to Gallery in 128 ms (warm launch).
+SKIP  orientation-2.jpg — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/jpeg pkg=com.nxtquantum.gallery }
+Testing 3/25  orientation-3.jpg
+PASS  Launcher returned to Gallery in 122 ms (warm launch).
+SKIP  orientation-3.jpg — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/jpeg pkg=com.nxtquantum.gallery }
+Testing 4/25  orientation-4.jpg
+PASS  Launcher returned to Gallery in 121 ms (warm launch).
+SKIP  orientation-4.jpg — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/jpeg pkg=com.nxtquantum.gallery }
+Testing 5/25  orientation-5.jpg
+PASS  Launcher returned to Gallery in 115 ms (warm launch).
+SKIP  orientation-5.jpg — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/jpeg pkg=com.nxtquantum.gallery }
+Testing 6/25  orientation-6.jpg
+PASS  Launcher returned to Gallery in 117 ms (warm launch).
+SKIP  orientation-6.jpg — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/jpeg pkg=com.nxtquantum.gallery }
+Testing 7/25  orientation-7.jpg
+PASS  Launcher returned to Gallery in 126 ms (warm launch).
+SKIP  orientation-7.jpg — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/jpeg pkg=com.nxtquantum.gallery }
+Testing 8/25  orientation-8.jpg
+PASS  Launcher returned to Gallery in 129 ms (warm launch).
+SKIP  orientation-8.jpg — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/jpeg pkg=com.nxtquantum.gallery }
+Testing 9/25  landscape.jpg
+PASS  Launcher returned to Gallery in 126 ms (warm launch).
+SKIP  landscape.jpg — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/jpeg pkg=com.nxtquantum.gallery }
+Testing 10/25  large.jpg
+PASS  Launcher returned to Gallery in 135 ms (warm launch).
+SKIP  large.jpg — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/jpeg pkg=com.nxtquantum.gallery }
+Testing 11/25  odd.png
+PASS  Launcher returned to Gallery in 119 ms (warm launch).
+SKIP  odd.png — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/png pkg=com.nxtquantum.gallery }
+Testing 12/25  portrait.png
+PASS  Launcher returned to Gallery in 111 ms (warm launch).
+SKIP  portrait.png — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/png pkg=com.nxtquantum.gallery }
+Testing 13/25  tall.jpg
+PASS  Launcher returned to Gallery in 128 ms (warm launch).
+SKIP  tall.jpg — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/jpeg pkg=com.nxtquantum.gallery }
+Testing 14/25  wide.jpg
+PASS  Launcher returned to Gallery in 128 ms (warm launch).
+SKIP  wide.jpg — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/jpeg pkg=com.nxtquantum.gallery }
+Testing 15/25  alpha.png
+PASS  Launcher returned to Gallery in 125 ms (warm launch).
+SKIP  alpha.png — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/png pkg=com.nxtquantum.gallery }
+Testing 16/25  indexed.gif
+PASS  Launcher returned to Gallery in 113 ms (warm launch).
+SKIP  indexed.gif — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/gif pkg=com.nxtquantum.gallery }
+Testing 17/25  photo (copy).jpeg
+PASS  Launcher returned to Gallery in 124 ms (warm launch).
+SKIP  photo (copy).jpeg — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/jpeg pkg=com.nxtquantum.gallery }
+Testing 18/25  photo.bmp
+PASS  Launcher returned to Gallery in 120 ms (warm launch).
+SKIP  photo.bmp — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/bmp pkg=com.nxtquantum.gallery }
+Testing 19/25  sample.webp
+PASS  Launcher returned to Gallery in 133 ms (warm launch).
+SKIP  sample.webp — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/webp pkg=com.nxtquantum.gallery }
+Testing 20/25  still.avif
+PASS  Launcher returned to Gallery in 114 ms (warm launch).
+SKIP  still.avif — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/avif pkg=com.nxtquantum.gallery }
+Testing 21/25  two.dots #1.png
+PASS  Launcher returned to Gallery in 112 ms (warm launch).
+SKIP  two.dots #1.png — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/png pkg=com.nxtquantum.gallery }
+Testing 22/25  नमस्ते 01.JPG
+PASS  Launcher returned to Gallery in 120 ms (warm launch).
+SKIP  नमस्ते 01.JPG — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/jpeg pkg=com.nxtquantum.gallery }
+Testing 23/25  clip.mp4
+PASS  Launcher returned to Gallery in 134 ms (warm launch).
+SKIP  clip.mp4 — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=video/mp4 pkg=com.nxtquantum.gallery }
+Testing 24/25  motion.gif
+PASS  Launcher returned to Gallery in 119 ms (warm launch).
+SKIP  motion.gif — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/gif pkg=com.nxtquantum.gallery }
+Testing 25/25  motion.webp
+PASS  Launcher returned to Gallery in 120 ms (warm launch).
+SKIP  motion.webp — am start exited 1 — Starting: Intent { act=android.intent.action.VIEW dat=content://media/... typ=image/webp pkg=com.nxtquantum.gallery }
+Finished media checks in Gallery.
+Confirmed removal of temporary sample folder.
+Summary of media checks: {'SKIP': 25}
+Recorded outcomes for 25 of 25 samples. REVIEW and SKIP need follow-up.
+No issue drafts generated. This does not exclude other defects.

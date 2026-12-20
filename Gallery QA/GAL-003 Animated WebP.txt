@@ -1,0 +1,23 @@
+Issue Description
+An animated WebP opens full-screen in Gallery but stays on a single frame. Gallery shows no Play button for the image.
+
+AI+ Nova 2 Power (APM501) • Android 16 • Build APM501_SW_V06_20261126
+Gallery 1.0 (com.nxtquantum.gallery)
+
+Expected Result
+An animated WebP should start playing automatically when opened full-screen.
+
+Steps to Reproduce
+1. Save a looping animated WebP to Pictures without converting it. The sample motion.webp is available in the Samples folder.
+2. Verify that the same file animates in another viewer.
+3. Open Gallery and select the WebP from the photo grid.
+4. Watch the full-screen image for 10 seconds without tapping. It stays on one frame.
+
+Issue Occurrence
+Reproduced manually. The exact number of manual attempts was not recorded. Separately, the automated test opened motion.webp once and detected no motion across two observation windows of 7.3 and 7.5 seconds. The source contains four distinct frames.
+
+Evidence Link
+Pending upload.
+
+Evidence Comment
+Recording pending. Show the same WebP animating in another viewer, then show it staying still in Gallery for 10 seconds.

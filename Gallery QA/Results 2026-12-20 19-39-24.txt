@@ -1,0 +1,17 @@
+Gallery QA  2026-12-20T19:39:24
+APM501 / Android 16 / APM501_SW_V06_20261126 / com.nxtquantum.gallery / versionName=1.0
+Part 1 — grid, zoom, resume, swipe and Back
+PASS  Launcher returned to Gallery in 120 ms (warm launch).
+PASS  Test thumbnails visible in grid: PNG, JPEG
+PASS  Opened and rendered the JPEG test image.
+CHECK  Could not verify double-tap zoom.
+PASS  Launcher returned to Gallery in 128 ms (warm launch).
+PASS  Returned from Home to the same image.
+PASS  Horizontal swipe rendered the other test image (PNG).
+PASS  Back returned to the thumbnail grid.
+Part 2 — importing 25 temporary format and orientation samples
+Confirmed removal of temporary sample folder.
+Summary of media checks: {}
+Separate grid checks are listed above. REVIEW and SKIP are not confirmed bugs.
+No issue drafts generated. This does not exclude other defects.
+STOP  ADB could not complete shell. Check the USB cable and phone authorization.

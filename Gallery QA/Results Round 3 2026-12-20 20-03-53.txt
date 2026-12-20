@@ -1,0 +1,55 @@
+Gallery QA round 3 — 2026-12-20T20:03:53
+APM501 / Android 16 / APM501_SW_V06_20261126 / com.nxtquantum.gallery / versionName=1.0
+Temporary album /sdcard/Pictures/GalleryQA_6b2b01ff135a. Watch Terminal for prompts. Press Q at a prompt to finish.
+Testing motion.gif — four verified source frames, each lasting 480 ms.
+Observed 1 distinct frames in 12 recognized views over 7.2 s.
+WAITING — watch the four-color photo for 5 seconds. If you see Play, tap it once.
+Observed 1 distinct frames in 12 recognized views over 7.2 s.
+motion.gif observations: static
+REVIEW  motion.gif stayed static during the observed attempts. Check expected format support.
+Testing motion.webp — four verified source frames, each lasting 480 ms.
+Observed 1 distinct frames in 12 recognized views over 7.3 s.
+WAITING — watch the four-color photo for 5 seconds. If you see Play, tap it once.
+Observed 1 distinct frames in 12 recognized views over 7.5 s.
+motion.webp observations: static
+REVIEW  motion.webp stayed static during the observed attempts. Check expected format support.
+Testing repeated open and Back navigation on a single sample.
+PASS  Verified 5 of 5 planned open and Back cycles.
+WAITING — automated checks complete. Return to the Gallery grid. Six optional guided checks are ready.
+
+GUIDED TESTS — use only the blue A, pink B and green C cards in GalleryQA_6b2b01ff135a.
+Skip features you cannot find. Never empty Trash or confirm permanent deletion. Return to the test album between checks.
+
+Multiple selection
+Long-press A, select B and C, then deselect B. Check the count and exit selection.
+Expected — Only A and C remain selected with a count of 2. Exiting clears selection.
+PASS  Tester response — Multiple selection
+
+Favorites
+Favorite A. Reopen Favorites, confirm A appears once, then remove A from Favorites.
+Expected — A appears once, then leaves Favorites while staying in its original album.
+PASS  Tester response — Favorites
+
+Cancel an edit
+Open B, start a crop, then cancel and discard the edit. Reopen B.
+Expected — The original B remains uncropped and no edited copy appears.
+PASS  Tester response — Cancel an edit
+
+Rotate the viewer
+Open C, turn the device sideways and back with auto-rotate already enabled. Skip if rotation is locked.
+Expected — The same photo remains visible, with no stretching or overlapping controls.
+PASS  Tester response — Rotate the viewer
+
+Trash and restore
+Select only C. Use Move to Trash only if reversible. Open Trash, restore C, and check its original album. Skip permanent deletion.
+Expected — C leaves the grid and returns once to the original album after restore.
+PASS  Tester response — Trash and restore
+
+Create and rename an album
+If Gallery offers Copy, copy only A to a new album QA-temp-f135a. Rename that new album by adding -2. Reopen it. Skip if you can only move the original.
+Expected — The new album shows its new name and contains one copy of A. The original remains in place.
+PASS  Tester response — Create and rename an album
+Any extra copy or album you created is left for you to inspect. Cleanup checks only the three original test files.
+Temporary album removed.
+Round 3 outcomes {'REVIEW': 2, 'PASS': 7}
+Review drafts in Issues Round 3 2026-12-20 20-03-53.txt

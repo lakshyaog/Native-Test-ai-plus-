@@ -1,0 +1,32 @@
+Gallery on AI+ Nova 2 Power
+Reproduction guide
+
+Start with the newest photos visible in Gallery, in portrait mode. Keep the phone unlocked and connected. Double-click Run Gallery.command on the Mac and leave the phone untouched until it finishes. The command uses the USB-connected Nova 2 Power.
+
+Read Results first. CHECK, REVIEW, PARTIAL, SKIP and BLOCKED need follow-up. A format may be unsupported, a permission may be missing or a gesture may not be implemented. None of those labels proves a bug. An Issues file contains drafts only. Verify the steps and the actual result before submitting. If the run stops, check the cleanup line in Results.
+
+The test copies samples to a new folder in Pictures. It removes its own copies at the end. Screen captures stay in memory. If the phone backs up new pictures automatically, test files could also sync. The Samples folder on the Mac contains the originals for reproduction.
+
+How to reproduce
+Use a fresh copy of the named sample on the phone. Preserve the original file and metadata. Open it from a file manager with Gallery for format and orientation checks. For grid checks, open it from Gallery. Record which route you used. If practical, repeat from the same starting point three times. Count only attempts you completed. Record intermittent failures too.
+
+What to look for
+• For orientation-1.jpg through orientation-8.jpg the arrow points up. Red and green are on top. Blue and yellow are below. Compare the thumbnail with full screen. All eight files should look alike.
+• For test.jpg and test.png check that tapping each striped thumbnail opens the matching photo. Zoom in and back out. Swipe to the other image and return to the grid.
+• Open motion.gif and motion.webp full-screen and watch each for 10 seconds without tapping. The colors should change if the format is supported. For clip.mp4, the silent video lasts eight seconds. Check the first frame, seek near the end, pause, resume and replay.
+• For the other static color cards the arrow points up. Look for missing corners, incorrect cropping after zoom reset, wrong aspect ratio or stale content after switching between different sizes. The alpha.png border is transparent.
+• For the Unicode, space, punctuation and uppercase filenames, compare opening the original with a renamed copy. Keep the real file extension intact.
+
+Extra checks to try manually with sample copies only
+1. Rotate between portrait and landscape while zoomed, then return to the grid. Check image identity, controls and layout.
+2. Switch apps and return during image viewing and video playback. Check for wrong media, persistent loading and duplicate playback.
+3. Open the share sheet and cancel without selecting a recipient. Check that Gallery returns to the original item.
+4. Enter selection mode, select two samples, deselect one and exit. Check that the count and highlights agree.
+5. If editing is available, crop a sample and cancel. Reopen it to check that the original is unchanged. Repeat with Save as copy and compare both files.
+6. If Trash is available, move a disposable copy to Trash and restore it. Check the album, image content and duplicate count. Skip any permanent deletion prompt.
+7. If Favorites is available, add and remove a sample. Compare the detail view with the Favorites album after reopening Gallery.
+8. If search is available, search for a sample using its full name, then clear the search. Note whether Gallery supports filename search before reporting a failure.
+9. Rotate or switch apps while a multi-selection is active. Verify that the indicated count matches the visible selection on return.
+10. Open two similarly named samples from different albums. Check the details and thumbnails to ensure the displayed file is the one selected.
+
+Report one distinct behavior per submission. Use the exact fields in Bug template.txt. Add the evidence link after reproducing it. Keep private photos and notifications out of recordings. The form allows up to 10 supported files, 1 GB each.

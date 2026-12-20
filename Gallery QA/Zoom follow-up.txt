@@ -1,0 +1,23 @@
+Issue Description
+Double-tapping a photo in Gallery leaves it at the same size. The photo opens normally, but the view does not zoom in around the tapped area.
+
+AI+ Nova 2 Power (APM501) • Android 16 • Build APM501_SW_V06_20261126
+Gallery 1.0 (com.nxtquantum.gallery)
+
+Expected Result
+A quick double-tap should zoom in on the tapped area of the photo.
+
+Steps to Reproduce
+1. Open Gallery on the Nova 2 Power.
+2. Open a photo full-screen and leave it at its initial size.
+3. Quickly tap the same spot near the center of the photo twice.
+4. Observe that the photo stays at its original size.
+
+Issue Occurrence
+Reproduced manually. Exact attempt count was not recorded.
+
+Evidence Link
+Pending upload.
+
+Evidence Comment
+Recording pending. Show the photo before and after the double-tap, with touch indicators visible if available.

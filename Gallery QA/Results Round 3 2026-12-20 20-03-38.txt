@@ -1,0 +1,7 @@
+Gallery QA round 3 — 2026-12-20T20:03:38
+APM501 / Android 16 / APM501_SW_V06_20261126 / com.nxtquantum.gallery / versionName=1.0
+Temporary album /sdcard/Pictures/GalleryQA_9fe500e06b48. Watch Terminal for prompts. Press Q at a prompt to finish.
+Testing motion.gif — four verified source frames, each lasting 480 ms.
+Temporary album removed.
+Round 3 outcomes {}
+STOP  Gallery lost focus. Check for a lock screen, permission prompt or app crash.
